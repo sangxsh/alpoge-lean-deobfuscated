@@ -203,3 +203,9 @@ project-11	P.M21505	79	w357961.w560388.w846893.w769929.w026292	theorem	RationalA
 project-11	P.M62496	27	w357961.w560388.w846893.val	def	RationalAbcReading.Elimination.operatorValue	RationalAbc/Elimination/WittRepresentationConvolution.lean	204
 project-11	P.M62496	30	w357961.w560388.w846893.w710721	structure	RationalAbcReading.Elimination.WittOperatorRepresentation	RationalAbc/Elimination/WittRepresentationConvolution.lean	209
 project-11	P.M62496	37	w357961.w560388.w846893.w189907	def	RationalAbcReading.Elimination.operatorDegreeSpan	RationalAbc/Elimination/WittRepresentationConvolution.lean	323
+project-11	P.M00775	12	w439130.w846084.w472901	def	RationalAbcReading.Elimination.HasSupportedNonzero	RationalAbc/Elimination/ClosedSupportPower.lean	37
+project-11	P.M90124	52	w439130.w846084.w444436	structure	RationalAbcReading.Elimination.EliminationData	RationalAbc/Elimination/ClosedSupportPower.lean	43
+project-11	P.M90124	70	w439130.w846084.v253241	def	RationalAbcReading.Elimination.WeightedIdealPowerElimination	RationalAbc/Elimination/ClosedSupportPower.lean	54
+project-11	P.M00775	28	w439130.w846084.w342158	def	RationalAbcReading.Elimination.BoundedSupportedIdealPower	RationalAbc/Elimination/ClosedSupportPower.lean	63
+project-11	P.M00775	85	w439130.w846084.w049882	def	RationalAbcReading.Elimination.PowerBoundForClosedSupport	RationalAbc/Elimination/ClosedSupportPower.lean	74
+project-11	P.M71548	40	w439130.w846084.w712777	theorem	RationalAbcReading.Elimination.power_bound_for_closed_support	RationalAbc/Elimination/ClosedSupportPower.lean	105

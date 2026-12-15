@@ -53,7 +53,7 @@ private theorem coeff_killCompl_mapDomain {R σ τ : Type} [CommRing R] {f : σ 
   | add G H hG hH => simp [hG, hH]
 
 -- Project 11 · P.M36572 · lines 26–29
-private theorem weight_mapDomain {σ τ : Type} (g : σ → τ) (w : τ → ℕ) (β : σ →₀ ℕ) :
+theorem weight_mapDomain {σ τ : Type} (g : σ → τ) (w : τ → ℕ) (β : σ →₀ ℕ) :
     weight w (β.mapDomain g) = weight (w ∘ g) β := by
   rw [weight_apply, weight_apply, sum_mapDomain_index (by simp) (by simp [add_mul])]
   rfl

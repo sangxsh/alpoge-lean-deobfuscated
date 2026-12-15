@@ -87,7 +87,8 @@ run_cmd do
       ``Elimination.linearIndependent_derivative_iterates,
       ``Elimination.PolynomialDerivationPreservesDegree.linearIndependent_iterates,
       ``Elimination.PolynomialDerivationPreservesDegree.det_ne_zero,
-      ``Elimination.translation_on_complement,
+      ``Elimination.translation_on_complement, ``Elimination.weight_mapDomain,
+      ``Elimination.power_bound_for_closed_support,
       ``Elimination.witt_derivative_commute,
       ``Elimination.monomial_derivative_integer_coefficient,
       ``Elimination.integer_derivative_coefficient_degree,
@@ -316,8 +317,8 @@ def abc_certificate(directory):
 def elimination_comparisons(directory):
     """Compare individual inputs to elimination, without assuming elimination itself."""
     return "\n".join([
-        original(directory, "P.M90124", (3, 8), (10, 12), (14, 34), (36, 40), (42, 46), (78, 87), (89, 90), (92, 95), (99, 100), (102, 102)),
-        original(directory, "P.M00775", (6, 10), (15, 20), (22, 26), (34, 41), (43, 46), (58, 62), (64, 68), (70, 81), (86, 86), (90, 90), (108, 108)),
+        original(directory, "P.M90124", (3, 8), (10, 12), (14, 34), (36, 40), (42, 46), (52, 60), (70, 76), (78, 87), (89, 90), (92, 95), (99, 100), (102, 102)),
+        original(directory, "P.M00775", (6, 10), (12, 13), (15, 20), (22, 32), (34, 41), (43, 46), (58, 62), (64, 68), (70, 81), (85, 86), (90, 90), (108, 108)),
         original(directory, "P.M72643").removeprefix("import Mathlib\n"),
         "namespace w357961.w560388.w846893\nopen MvPolynomial",
         original(directory, "P.M44118", (12, 12)),
@@ -435,6 +436,18 @@ example : @w548576 = @NaturalWeightBound := rfl
 example : w479054 := by
   intro p _ K _ r n S hS
   obtain ⟨τ, hτ, hc⟩ := translation_on_complement p K r n S hS
+  exact ⟨τ, ⟨hτ.base, hτ.lead, hτ.total⟩, hc⟩
+example : @w472901 = @HasSupportedNonzero := rfl
+example : w342158 = BoundedSupportedIdealPower := rfl
+-- The original records differ from ComplementShift and EliminationData only by name.
+example : w049882 := by
+  intro hElimination hShift
+  refine power_bound_for_closed_support
+    (fun σ φ K _ _ _ _ w f τ U a γ g δ J hData hlt hcoeff => hElimination σ φ K w f τ U a γ g δ J
+      ⟨⟨hData.shift.base, hData.shift.lead, hData.shift.total⟩, hData.fg, hData.weightBound, hData.lt,
+        hData.box, hData.exists_nonzero_supported⟩ hlt hcoeff) ?_
+  intro p _ K _ r n S hS
+  obtain ⟨τ, hτ, hc⟩ := hShift p K r n S hS
   exact ⟨τ, ⟨hτ.base, hτ.lead, hτ.total⟩, hc⟩
 example : w560482 = HomogeneousLiftFromLevelZero := rfl
 example : w560482 := homogeneous_lift_from_level_zero

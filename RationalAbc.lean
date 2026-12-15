@@ -41,6 +41,7 @@ import RationalAbc.Elimination.GridSubstitution
 import RationalAbc.Elimination.UnivariateCoordinate
 import RationalAbc.Elimination.SaturatedIterateDeterminant
 import RationalAbc.Elimination.ComplementTranslation
+import RationalAbc.Elimination.ClosedSupportPower
 import RationalAbc.Elimination.WittRepresentationConvolution
 import RationalAbc.LocalAssembly
 import RationalAbc.RuleSizes

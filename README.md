@@ -89,7 +89,7 @@ The lift of $(Y(X+Y))^{2\kappa+1}$ belongs to the second space, so the vanishing
 
 ## How much of elimination can I read on its own?
 
-The [assembly proof](Integration/Elimination.lean#L57-L108) supplies 27 inputs to a single argument. 17 of 27 now have standalone proofs. Their numbers below follow the order in the source.
+The [assembly proof](Integration/Elimination.lean#L57-L108) supplies 27 inputs to a single argument. 18 of 27 now have standalone proofs. Their numbers below follow the order in the source.
 
 | Input | What it gives |
 | --- | --- |
@@ -103,6 +103,7 @@ The [assembly proof](Integration/Elimination.lean#L57-L108) supplies 27 inputs t
 | [10. Descend from an ideal power](RationalAbc/Elimination/IdealPowerDescent.lean) | From a nonzero polynomial in $J^r$ of weight at most $cr$, extract one in $J$ using the same variables and with weight at most $(n+2)c$ in $n$ variables. |
 | [11. Preserve downward-closed support](RationalAbc/Elimination/ClosedSupportDerivative.lean) | A Witt carry uses lower coordinates in its slot. Closing the allowed coordinates downwards keeps each derivative in the same support. |
 | [12. Translate on the complementary coordinates](RationalAbc/Elimination/ComplementTranslation.lean) | Extract coefficients in the complement of a downward-closed set. The inner weight and outer weight together stay within the original budget. |
+| [13. Supported power of the derivative ideal](RationalAbc/Elimination/ClosedSupportPower.lean) | Given the conclusion of input 8 and the translation from input 12, rescale coordinate weights to powers of $p$ and count outer monomials. This gives a nonzero element of a power of the derivative ideal that is supported on a downward-closed set, with weight at most $\gamma\,k!\,e^k\rho$. Here $k$ counts the coordinates outside the set. |
 | [14. Ideal powers](RationalAbc/Elimination/IdealPowerDerivative.lean) | The derivative weight budget grows in proportion to the power of the ideal. |
 | [15. Product weights](RationalAbc/Elimination/ProductWeights.lean) | The smallest and largest weights in the product bound the sum of any two factor weights. |
 | [16. Extract an irreducible factor](RationalAbc/Elimination/IrreducibleFactor.lean) | Use the two product weight bounds to find an irreducible factor that preserves the required derivative vanishing. |
